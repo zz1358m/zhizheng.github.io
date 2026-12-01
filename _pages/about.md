@@ -37,7 +37,7 @@ I am willing to discuss the above topics via email!
 
 * **\[p.1\]** **Zhi Zheng**, <u>Rongsheng Chen</u>, <u>Yunpeng Ba</u>, Zhenkun Wang, Yee Whye Teh, Wee Sun Lee. *Agentic ESOpt: Fine-Tuning Long-Horizon LLM Agents with Minimal GPU Requirements.* arXiv:2608.17310. NeurIPS 2026 Workshop on Resource-Aware Agentic AI. [[Project Page](https://zz1358m.github.io/Project-Agentic-ESOpt) & [Paper](https://arxiv.org/abs/2608.17310) & [Code](https://github.com/zz1358m/Agentic-ESOpt)].
 
-* **\[p.2\]** <u>Yunpeng Ba</u>\*, **Zhi Zheng**\*†, <u>Yue Xie</u>, <u>Jiaqing Li</u>, Xialiang Tong, Tao Zhong, Mingxuan Yuan, Zhichao Lu, Xuyang Wu, Zhenkun Wang†. *Understanding Evolution Strategies for LLM Reasoning: Broader Reasoning Coverage than GRPO.* arXiv:2608.27351. [[Paper](https://arxiv.org/abs/2608.27351)].
+* **\[p.2\]** <u>Yunpeng Ba</u>\*, **Zhi Zheng**\*†, <u>Yue Xie</u>, <u>Jiaqing Li</u>, Xialiang Tong, Tao Zhong, Mingxuan Yuan, Zhichao Lu, Xuyang Wu, Zhenkun Wang†. *Understanding Evolution Strategies for LLM Reasoning: Broader Reasoning Coverage than GRPO.* arXiv:2608.27351. [[Paper](https://arxiv.org/abs/2608.27351) & [Code](https://github.com/yunpengba7/understanding-es)].
 
 * **\[p.3\]** **Zhi Zheng**, <u>Yu Gu</u>, Wei Liu, Yee Whye Teh, Wee Sun Lee. *SofT-GRPO: Surpassing Discrete-Token LLM Reinforcement Learning via Gumbel-Reparameterized Soft-Thinking Policy Optimization.* arXiv:2511.06411. [[Paper](https://arxiv.org/abs/2511.06411) & [Code](https://github.com/zz1358m/SofT-GRPO-master)].
 
