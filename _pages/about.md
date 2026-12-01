@@ -57,7 +57,7 @@ I am willing to discuss the above topics via email!
 
 ### Conference and Journal Publications
 
-* **\[c.1\]** **Zhi Zheng**, Wei Liu, Wee Sun Lee. *Rethinking Latent Reasoning Methods: Latent Reasoning LLMs Have Not Taken Advantage of Token Continuity.* **AAAI 2027**.
+* **\[c.1\]** **Zhi Zheng**, Wee Sun Lee, Wei Liu. *Rethinking Latent Reasoning Methods: Latent Reasoning LLMs Have Not Taken Advantage of Token Continuity.* **AAAI 2027**.
 
 * **\[c.2\]** **Zhi Zheng**, Zhuoliang Xie, Zhenkun Wang, Bryan Hooi†. *Monte Carlo Tree Search for Comprehensive Exploration in LLM-Based Automatic Heuristic Design.* **ICML 2025**. [[Paper](https://arxiv.org/abs/2501.08603) & [Code](https://github.com/zz1358m/MCTS-AHD-master/tree/main)].
 
