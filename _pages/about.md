@@ -57,15 +57,17 @@ I am willing to discuss the above topics via email!
 
 ### Conference and Journal Publications
 
-* **\[c.1\]** **Zhi Zheng**, Zhuoliang Xie, Zhenkun Wang, Bryan Hooi†. *Monte Carlo Tree Search for Comprehensive Exploration in LLM-Based Automatic Heuristic Design.* **ICML 2025**. [[Paper](https://arxiv.org/abs/2501.08603) & [Code](https://github.com/zz1358m/MCTS-AHD-master/tree/main)].
+* **\[c.1\]** **Zhi Zheng**, Wei Liu, Wee Sun Lee. *Rethinking Latent Reasoning Methods: Latent Reasoning LLMs Have Not Taken Advantage of Token Continuity.* **AAAI 2027**.
 
-* **\[c.2\]** **Zhi Zheng**, Changliang Zhou, Xialiang Tong, Mingxuan Yuan, Zhenkun Wang†. *UDC: A Unified Neural Divide-and-Conquer Framework for Large-Scale Combinatorial Optimization Problems.* **NeurIPS 2024**. [[Paper](https://arxiv.org/abs/2407.00312) & [Code](https://github.com/CIAM-Group/NCO_code/tree/main/single_objective/UDC-Large-scale-CO-master)].
+* **\[c.2\]** **Zhi Zheng**, Zhuoliang Xie, Zhenkun Wang, Bryan Hooi†. *Monte Carlo Tree Search for Comprehensive Exploration in LLM-Based Automatic Heuristic Design.* **ICML 2025**. [[Paper](https://arxiv.org/abs/2501.08603) & [Code](https://github.com/zz1358m/MCTS-AHD-master/tree/main)].
 
-* **\[c.3\]** **Zhi Zheng**\*, Shunyu Yao\*, Zhenkun Wang†, Xialiang Tong, Mingxuan Yuan, Ke Tang. *DPN: Decoupling Partition and Navigation for Neural Solvers of Min-max Vehicle Routing Problems.* **ICML 2024**. [[Paper](https://arxiv.org/abs/2405.17272) & [Code](https://github.com/CIAM-Group/NCO_code/tree/main/single_objective/DPN-minmaxVRP-master)].
+* **\[c.3\]** **Zhi Zheng**, Changliang Zhou, Xialiang Tong, Mingxuan Yuan, Zhenkun Wang†. *UDC: A Unified Neural Divide-and-Conquer Framework for Large-Scale Combinatorial Optimization Problems.* **NeurIPS 2024**. [[Paper](https://arxiv.org/abs/2407.00312) & [Code](https://github.com/CIAM-Group/NCO_code/tree/main/single_objective/UDC-Large-scale-CO-master)].
 
-* **\[c.4\]** <u>Rui Sun</u>\*, **Zhi Zheng**\*, Zhenkun Wang†. *Learning Encodings for Constructive Neural Combinatorial Optimization Needs to Regret.* **AAAI 2024**. [[Paper](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nxJ4qM4AAAAJ&citation_for_view=nxJ4qM4AAAAJ:d1gkVwhDpl0C) & [Code](https://github.com/CIAM-Group/NCO_code/tree/main/single_objective/LCH-Regret)].
+* **\[c.4\]** **Zhi Zheng**\*, Shunyu Yao\*, Zhenkun Wang†, Xialiang Tong, Mingxuan Yuan, Ke Tang. *DPN: Decoupling Partition and Navigation for Neural Solvers of Min-max Vehicle Routing Problems.* **ICML 2024**. [[Paper](https://arxiv.org/abs/2405.17272) & [Code](https://github.com/CIAM-Group/NCO_code/tree/main/single_objective/DPN-minmaxVRP-master)].
 
-* **\[c.5\]** **Zhi Zheng**\*, Shunyu Yao\*, Genghui Li, Linxi Han, Zhenkun Wang†. *Pareto Improver: Learning Improvement Heuristics for Multi-Objective Route Planning.* **IEEE Transactions on Intelligent Transportation Systems**, 25(1):1033–1043, 2024. [[Paper](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nxJ4qM4AAAAJ&citation_for_view=nxJ4qM4AAAAJ:u-x6o8ySG0sC) & [Code](https://github.com/CIAM-Group/NCO_code/tree/main/multi-objective/PI)].
+* **\[c.5\]** <u>Rui Sun</u>\*, **Zhi Zheng**\*, Zhenkun Wang†. *Learning Encodings for Constructive Neural Combinatorial Optimization Needs to Regret.* **AAAI 2024**. [[Paper](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nxJ4qM4AAAAJ&citation_for_view=nxJ4qM4AAAAJ:d1gkVwhDpl0C) & [Code](https://github.com/CIAM-Group/NCO_code/tree/main/single_objective/LCH-Regret)].
+
+* **\[c.6\]** **Zhi Zheng**\*, Shunyu Yao\*, Genghui Li, Linxi Han, Zhenkun Wang†. *Pareto Improver: Learning Improvement Heuristics for Multi-Objective Route Planning.* **IEEE Transactions on Intelligent Transportation Systems**, 25(1):1033–1043, 2024. [[Paper](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nxJ4qM4AAAAJ&citation_for_view=nxJ4qM4AAAAJ:u-x6o8ySG0sC) & [Code](https://github.com/CIAM-Group/NCO_code/tree/main/multi-objective/PI)].
 
 ## Teaching
 
