@@ -13,7 +13,7 @@ I am a **third-year Ph.D. candidate** from [School of Computing](https://www.com
 
 Previously, I finished my undergraduate studies in June 2024 at the Southern University of Science and Technology (SUSTech), China, focusing on Neural Combinatorial Optimization and Reinforcement Learning, supervised by [Prof. Zhenkun Wang](https://scholar.google.com/citations?user=r9ezy2gAAAAJ&hl=en), [Prof. Xin Yao](https://scholar.google.com/citations?hl=en&user=UUtYPl4AAAAJ), and [Prof. Ke Tang](https://scholar.google.com/citations?user=mzLHFbAAAAAJ&hl=en). I am still working with them now.
 
-**My CV is here: [Zhi Zheng's Curriculum Vitae (PDF)](https://zz1358m.github.io/zhizheng.github.io/assets/CV_Zhi_Zheng.pdf)** (updated November 2026).
+**My CV is here: [Zhi Zheng's Curriculum Vitae (PDF)](https://zz1358m.github.io/zhizheng.github.io/assets/CV_Zhi_Zheng.pdf)** (updated December 2026).
 
 Email: zhi.zheng@u.nus.edu / [Google Scholar](https://scholar.google.com/citations?user=nxJ4qM4AAAAJ&hl=en) / [GitHub](https://github.com/zz1358m) / [alphaXiv](https://www.alphaxiv.org/@zhi-zheng) / [ORCID](https://orcid.org/0009-0005-8785-8177)
 
@@ -35,25 +35,25 @@ I am willing to discuss the above topics via email!
 
 ### Selected Preprints
 
-* **\[p.1\]** **Zhi Zheng**, <u>Rongsheng Chen</u>, <u>Yunpeng Ba</u>, Zhenkun Wang, Yee Whye Teh, Wee Sun Lee. *Agentic ESOpt: Fine-Tuning Long-Horizon LLM Agents with Minimal GPU Requirements.* arXiv:2608.17310. NeurIPS 2026 Workshop on Resource-Aware Agentic AI. [[Project Page](https://zz1358m.github.io/Project-Agentic-ESOpt) & [Paper](https://arxiv.org/abs/2608.17310) & [Code](https://github.com/zz1358m/Agentic-ESOpt)].
-
-* **\[p.2\]** <u>Yunpeng Ba</u>\*, **Zhi Zheng**\*†, <u>Yue Xie</u>, <u>Jiaqing Li</u>, Xialiang Tong, Tao Zhong, Mingxuan Yuan, Zhichao Lu, Xuyang Wu, Zhenkun Wang†. *Understanding Evolution Strategies for LLM Reasoning: Broader Reasoning Coverage than GRPO.* arXiv:2608.27351. [[Paper](https://arxiv.org/abs/2608.27351) & [Code](https://github.com/yunpengba7/understanding-es)].
-
-* **\[p.3\]** **Zhi Zheng**, <u>Yu Gu</u>, Wei Liu, Yee Whye Teh, Wee Sun Lee. *SofT-GRPO: Surpassing Discrete-Token LLM Reinforcement Learning via Gumbel-Reparameterized Soft-Thinking Policy Optimization.* arXiv:2511.06411. [[Paper](https://arxiv.org/abs/2511.06411) & [Code](https://github.com/zz1358m/SofT-GRPO-master)].
+* **\[p.1\]** **Zhi Zheng**, <u>Yu Gu</u>, Wei Liu, Yee Whye Teh, Wee Sun Lee. *SofT-GRPO: Surpassing Discrete-Token LLM Reinforcement Learning via Gumbel-Reparameterized Soft-Thinking Policy Optimization.* arXiv:2511.06411. [[Paper](https://arxiv.org/abs/2511.06411) & [Code](https://github.com/zz1358m/SofT-GRPO-master)].
 
 ### Selected Conference and Journal Publications
 
-* **\[c.1\]** **Zhi Zheng**, Wei Liu, Wee Sun Lee. *Rethinking Latent Reasoning Methods: Latent Reasoning LLMs Have Not Taken Advantage of Token Continuity.* **AAAI 2027**. [[Paper](https://arxiv.org/abs/2612.26220) & [Code](https://github.com/zz1358m/Q-Latent-Reasoning)].
+* **\[c.1\]** **Zhi Zheng**, <u>Rongsheng Chen</u>, <u>Yunpeng Ba</u>, Zhenkun Wang, Yee Whye Teh, Wee Sun Lee. *Agentic ESOpt: Fine-Tuning Long-Horizon LLM Agents with Minimal GPU Requirements.* **ICLR 2027**. NeurIPS 2026 Workshop on Resource-Aware Agentic AI. [[Project Page](https://zz1358m.github.io/Project-Agentic-ESOpt) & [Paper](https://arxiv.org/abs/2608.17310) & [Code](https://github.com/zz1358m/Agentic-ESOpt)].
 
-* **\[c.2\]** **Zhi Zheng**, Zhuoliang Xie, Zhenkun Wang, Bryan Hooi†. *Monte Carlo Tree Search for Comprehensive Exploration in LLM-Based Automatic Heuristic Design.* **ICML 2025**. [[Paper](https://arxiv.org/abs/2501.08603) & [Code](https://github.com/zz1358m/MCTS-AHD-master/tree/main)].
+* **\[c.2\]** <u>Yunpeng Ba</u>\*, **Zhi Zheng**\*†, <u>Yue Xie</u>, <u>Jiaqing Li</u>, Xialiang Tong, Tao Zhong, Mingxuan Yuan, Zhichao Lu, Xuyang Wu, Zhenkun Wang†. *Understanding Evolution Strategies for LLM Reasoning: Broader Reasoning Coverage than GRPO.* **ICLR 2027**. [[Paper](https://arxiv.org/abs/2608.27351) & [Code](https://github.com/yunpengba7/understanding-es)].
 
-* **\[c.3\]** **Zhi Zheng**, Changliang Zhou, Xialiang Tong, Mingxuan Yuan, Zhenkun Wang†. *UDC: A Unified Neural Divide-and-Conquer Framework for Large-Scale Combinatorial Optimization Problems.* **NeurIPS 2024**. [[Paper](https://arxiv.org/abs/2407.00312) & [Code](https://github.com/CIAM-Group/NCO_code/tree/main/single_objective/UDC-Large-scale-CO-master)].
+* **\[c.3\]** **Zhi Zheng**, Wei Liu, Wee Sun Lee. *Rethinking Latent Reasoning Methods: Latent Reasoning LLMs Have Not Taken Advantage of Token Continuity.* **AAAI 2027**. [[Paper](https://arxiv.org/abs/2612.26220) & [Code](https://github.com/zz1358m/Q-Latent-Reasoning)].
 
-* **\[c.4\]** **Zhi Zheng**\*, Shunyu Yao\*, Zhenkun Wang†, Xialiang Tong, Mingxuan Yuan, Ke Tang. *DPN: Decoupling Partition and Navigation for Neural Solvers of Min-max Vehicle Routing Problems.* **ICML 2024**. [[Paper](https://arxiv.org/abs/2405.17272) & [Code](https://github.com/CIAM-Group/NCO_code/tree/main/single_objective/DPN-minmaxVRP-master)].
+* **\[c.4\]** **Zhi Zheng**, Zhuoliang Xie, Zhenkun Wang, Bryan Hooi†. *Monte Carlo Tree Search for Comprehensive Exploration in LLM-Based Automatic Heuristic Design.* **ICML 2025**. [[Paper](https://arxiv.org/abs/2501.08603) & [Code](https://github.com/zz1358m/MCTS-AHD-master/tree/main)].
 
-* **\[c.5\]** <u>Rui Sun</u>\*, **Zhi Zheng**\*, Zhenkun Wang†. *Learning Encodings for Constructive Neural Combinatorial Optimization Needs to Regret.* **AAAI 2024**. [[Paper](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nxJ4qM4AAAAJ&citation_for_view=nxJ4qM4AAAAJ:d1gkVwhDpl0C) & [Code](https://github.com/CIAM-Group/NCO_code/tree/main/single_objective/LCH-Regret)].
+* **\[c.5\]** **Zhi Zheng**, Changliang Zhou, Xialiang Tong, Mingxuan Yuan, Zhenkun Wang†. *UDC: A Unified Neural Divide-and-Conquer Framework for Large-Scale Combinatorial Optimization Problems.* **NeurIPS 2024**. [[Paper](https://arxiv.org/abs/2407.00312) & [Code](https://github.com/CIAM-Group/NCO_code/tree/main/single_objective/UDC-Large-scale-CO-master)].
 
-* **\[c.6\]** **Zhi Zheng**\*, Shunyu Yao\*, Genghui Li, Linxi Han, Zhenkun Wang†. *Pareto Improver: Learning Improvement Heuristics for Multi-Objective Route Planning.* **IEEE Transactions on Intelligent Transportation Systems**, 25(1):1033–1043, 2024. [[Paper](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nxJ4qM4AAAAJ&citation_for_view=nxJ4qM4AAAAJ:u-x6o8ySG0sC) & [Code](https://github.com/CIAM-Group/NCO_code/tree/main/multi-objective/PI)].
+* **\[c.6\]** **Zhi Zheng**\*, Shunyu Yao\*, Zhenkun Wang†, Xialiang Tong, Mingxuan Yuan, Ke Tang. *DPN: Decoupling Partition and Navigation for Neural Solvers of Min-max Vehicle Routing Problems.* **ICML 2024**. [[Paper](https://arxiv.org/abs/2405.17272) & [Code](https://github.com/CIAM-Group/NCO_code/tree/main/single_objective/DPN-minmaxVRP-master)].
+
+* **\[c.7\]** <u>Rui Sun</u>\*, **Zhi Zheng**\*, Zhenkun Wang†. *Learning Encodings for Constructive Neural Combinatorial Optimization Needs to Regret.* **AAAI 2024**. [[Paper](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nxJ4qM4AAAAJ&citation_for_view=nxJ4qM4AAAAJ:d1gkVwhDpl0C) & [Code](https://github.com/CIAM-Group/NCO_code/tree/main/single_objective/LCH-Regret)].
+
+* **\[c.8\]** **Zhi Zheng**\*, Shunyu Yao\*, Genghui Li, Linxi Han, Zhenkun Wang†. *Pareto Improver: Learning Improvement Heuristics for Multi-Objective Route Planning.* **IEEE Transactions on Intelligent Transportation Systems**, 25(1):1033–1043, 2024. [[Paper](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nxJ4qM4AAAAJ&citation_for_view=nxJ4qM4AAAAJ:u-x6o8ySG0sC) & [Code](https://github.com/CIAM-Group/NCO_code/tree/main/multi-objective/PI)].
 
 ## Teaching
 
